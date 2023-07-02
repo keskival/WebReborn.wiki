@@ -1,4 +1,4 @@
-This is a directory of sites taking part, and pledging to not use intrusive ads, tracking and other dark patterns on their sites.
+This is a directory of sites taking part, and pledging to not use intrusive ads, paywalls, tracking and other dark patterns on their sites.
 
 ## Communities
 
