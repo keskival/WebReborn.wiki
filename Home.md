@@ -1,4 +1,4 @@
-Welcome to the SitesAgainstTracking wiki!
+Welcome to the WebReborn wiki!
 Feel free to contribute!
 
 What if we started making the web again from scratch, with collections of links on sites like we used to have, and making search engines which crawl these, deranking sites which have ads, paywalls or tracking cookies?
